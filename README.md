@@ -80,5 +80,5 @@ Este projeto está licenciado sob os termos da licença **MIT**. Veja o arquivo
 
 ## Download
 
-- [⬇️ Baixar para Windows (.exe)](./dist/CloneSites.exe?raw=1)
-- [⬇️ Baixar para Linux (x86_64)](./dist/CloneSites?raw=1)
+- [⬇️ Baixar para Windows (.exe)](https://github.com/LucasFerrDev/page-duplicator/raw/refs/heads/main/dist/CloneSites.exe)
+- [⬇️ Baixar para Linux (x86_64)](https://github.com/LucasFerrDev/page-duplicator/raw/refs/heads/main/dist/CloneSites)
