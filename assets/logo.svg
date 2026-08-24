@@ -1,0 +1,55 @@
+<svg width="360" height="360" viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="pageBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="pageFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="360" height="360" rx="56" fill="url(#bg)"/>
+
+  <!-- back page (original) -->
+  <g filter="url(#soft)">
+    <rect x="95" y="70" width="150" height="190" rx="14" fill="url(#pageBack)"/>
+    <rect x="95" y="70" width="150" height="34" rx="14" fill="#334155"/>
+    <circle cx="113" cy="87" r="4.5" fill="#f87171"/>
+    <circle cx="128" cy="87" r="4.5" fill="#fbbf24"/>
+    <circle cx="143" cy="87" r="4.5" fill="#34d399"/>
+    <rect x="112" y="122" width="116" height="10" rx="5" fill="#cbd5e1"/>
+    <rect x="112" y="144" width="90" height="8" rx="4" fill="#94a3b8"/>
+    <rect x="112" y="160" width="100" height="8" rx="4" fill="#94a3b8"/>
+    <rect x="112" y="176" width="70" height="8" rx="4" fill="#94a3b8"/>
+    <rect x="112" y="200" width="116" height="40" rx="8" fill="#94a3b8" opacity="0.6"/>
+  </g>
+
+  <!-- front page (clone) -->
+  <g filter="url(#soft)">
+    <rect x="150" y="118" width="150" height="190" rx="14" fill="url(#pageFront)"/>
+    <rect x="150" y="118" width="150" height="34" rx="14" fill="#312e81"/>
+    <circle cx="168" cy="135" r="4.5" fill="#f87171"/>
+    <circle cx="183" cy="135" r="4.5" fill="#fbbf24"/>
+    <circle cx="198" cy="135" r="4.5" fill="#34d399"/>
+    <rect x="167" y="170" width="116" height="10" rx="5" fill="#e0e7ff"/>
+    <rect x="167" y="192" width="90" height="8" rx="4" fill="#c7d2fe"/>
+    <rect x="167" y="208" width="100" height="8" rx="4" fill="#c7d2fe"/>
+    <rect x="167" y="224" width="70" height="8" rx="4" fill="#c7d2fe"/>
+    <rect x="167" y="248" width="116" height="40" rx="8" fill="#c7d2fe" opacity="0.7"/>
+  </g>
+
+  <!-- duplication arrow -->
+  <g filter="url(#soft)">
+    <circle cx="115" cy="280" r="26" fill="#0ea5e9"/>
+    <path d="M104 280h20M116 270l10 10-10 10" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
